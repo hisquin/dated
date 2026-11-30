@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Arkon Studio | Product design and development in Musanze, Rwanda</title>
+<meta name="description" content="Arkon Studio designs and builds brand identities, web and mobile apps, custom software and AI tools from Musanze, Rwanda. Arkon School teaches product building in cohorts.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=JetBrains+Mono:wght@400&display=swap">
+<style>
+:root{--paper:#F4F6F3;--mist:#E3E9E5;--ink:#1E2527;--slate:#566063;--moss:#2C6A55;--rule:#C4CEC8;--on-moss:#F4F6F3;
+--sans:"Bricolage Grotesque",ui-sans-serif,system-ui,sans-serif;--serif:"Source Serif 4",Georgia,serif;--mono:"JetBrains Mono",ui-monospace,monospace;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light dark}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--paper:#131A1B;--mist:#1B2526;--ink:#E6ECE8;--slate:#9DAAA7;--moss:#79C4A5;--rule:#2D3A3B;--on-moss:#131A1B}}
+:root[data-theme="dark"]{--paper:#131A1B;--mist:#1B2526;--ink:#E6ECE8;--slate:#9DAAA7;--moss:#79C4A5;--rule:#2D3A3B;--on-moss:#131A1B}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 1.125rem/1.65 var(--serif)}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--moss);outline-offset:3px}
+.skip{position:absolute;left:-999px;top:0;background:var(--moss);color:var(--on-moss);padding:.6rem 1rem;font-family:var(--sans)}
+.skip:focus{left:0}
+.wrap{max-width:70rem;margin:0 auto;padding:0 1.5rem}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-top:1.4rem;padding-bottom:1.4rem;flex-wrap:wrap}
+.mark{font:800 1.7rem/1 var(--sans);letter-spacing:-.04em;text-decoration:none}
+nav{display:flex;align-items:center;gap:1.4rem;font:500 1rem var(--sans);flex-wrap:wrap}
+nav a{text-decoration:none}
+nav a:hover{text-decoration:underline;text-underline-offset:.25em}
+.btn{display:inline-block;font:800 1rem/1 var(--sans);background:var(--moss);color:var(--on-moss);padding:.95rem 1.4rem;border:0;border-radius:2px;text-decoration:none;cursor:pointer}
+.btn:hover{filter:brightness(1.12)}
+.btn.ghost{background:none;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
+.hero{display:grid;gap:3rem;padding:clamp(3rem,10vh,6.5rem) 0 clamp(3rem,8vh,5rem)}
+h1{font:800 clamp(3.1rem,10vw,8rem)/.92 var(--sans);letter-spacing:-.045em;margin:0 0 1.6rem}
+h1 span{display:block}
+.lede{max-width:35rem;margin:0 0 2rem;font-size:1.25rem}
+.actions{display:flex;gap:1rem;flex-wrap:wrap}
+.place{border-left:3px solid var(--moss);padding-left:1.25rem;font-size:1rem}
+.place h2{font:800 1.25rem var(--sans);margin:0 0 .4rem;letter-spacing:-.02em}
+.place p{margin:.35rem 0}
+.coord{font:400 .9rem var(--mono);color:var(--slate)}
+@media (min-width:900px){.hero{grid-template-columns:minmax(0,8fr) minmax(0,4fr);align-items:end}}
+.row{display:grid;gap:1.2rem 3rem;padding:3.5rem 0;border-top:1px solid var(--rule)}
+@media (min-width:900px){.row{grid-template-columns:minmax(0,4fr) minmax(0,8fr)}}
+h2.t{font:800 clamp(1.8rem,3.6vw,2.6rem)/1.05 var(--sans);letter-spacing:-.035em;margin:0}
+.row p{margin:0 0 1rem;max-width:40rem}
+dl{margin:0;max-width:42rem}
+dl>div{padding:1.1rem 0;border-bottom:1px solid var(--rule)}
+dl>div:first-child{padding-top:0}
+dt{font:800 1.3rem var(--sans);letter-spacing:-.02em}
+dd{margin:.3rem 0 0;color:var(--slate)}
+ol,ul{margin:0 0 1rem;padding-left:1.3rem;max-width:42rem}
+li{margin:0 0 1rem;padding-left:.3rem}
+li::marker{font-family:var(--sans);font-weight:800;color:var(--moss)}
+li strong{font-family:var(--sans);font-weight:800;letter-spacing:-.01em}
+.empty{background:var(--mist);padding:1.6rem;max-width:42rem}
+.empty p:last-child{margin-bottom:0}
+form{display:grid;gap:1.1rem;max-width:36rem}
+label{display:grid;gap:.35rem;font:500 1rem var(--sans)}
+input,select,textarea{font:400 1.05rem var(--serif);color:var(--ink);background:var(--paper);border:2px solid var(--rule);border-radius:2px;padding:.75rem .85rem;width:100%}
+input:focus,select:focus,textarea:focus{border-color:var(--moss);outline:none}
+textarea{min-height:8rem;resize:vertical}
+.note{font-size:.95rem;color:var(--slate)}
+.mail{font:800 clamp(1.2rem,3.4vw,1.9rem) var(--sans);letter-spacing:-.03em;word-break:break-word}
+footer{border-top:1px solid var(--rule);margin-top:2rem}
+footer .wrap{padding-top:2rem;padding-bottom:2.5rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.95rem;color:var(--slate)}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header>
+<div class="wrap">
+<a class="mark" href="#top" aria-label="Arkon, home">arkon</a>
+<nav aria-label="Primary">
+<a href="#services">Studio</a><a href="#school">School</a><a href="#method">Method</a><a href="#work">Work</a><a href="#team">Team</a>
+<a class="btn" href="#contact">Start a project</a>
+</nav>
+</div>
+</header>
+
+<main id="main">
+<div class="wrap" id="top">
+
+<section class="hero" aria-labelledby="h">
+<div>
+<h1 id="h"><span>Built here.</span><span>Built like it matters.</span></h1>
+<p class="lede">Arkon is a product design and development studio in Musanze, Rwanda. We design brand identities, build web and mobile apps, custom software and AI tools, and advise on technology decisions. And through Arkon School, we teach people to build products of their own.</p>
+<div class="actions">
+<a class="btn" href="#contact">Start a project</a>
+<a class="btn ghost" href="#school">Join Arkon School</a>
+</div>
+</div>
+<aside class="place" aria-label="Studio location and hours">
+<h2>Musanze, Rwanda</h2>
+<p class="coord">1.50°S 29.63°E, about 1,850 m</p>
+<p id="status">Send us a message any time. We reply within one working day.</p>
+<p id="mine"></p>
+</aside>
+</section>
+
+<section class="row" id="services" aria-labelledby="s">
+<h2 class="t" id="s">What the studio makes</h2>
+<dl>
+<div><dt>Brand identity</dt><dd>Name, logo, colour, type and the guidelines to use them. For new companies and for companies that have outgrown their first logo.</dd></div>
+<div><dt>Web and mobile apps</dt><dd>Websites, booking and inquiry systems, web apps and mobile apps, designed and built by the same people.</dd></div>
+<div><dt>Custom software</dt><dd>Internal tools, workflow systems, dashboards and integrations for businesses whose needs don’t fit off-the-shelf software.</dd></div>
+<div><dt>AI and data</dt><dd>Assistants that answer from your own information, document and data tools, and models trained on your data. Built with clear limits and a human in the loop.</dd></div>
+<div><dt>IT consulting</dt><dd>A second opinion before you spend: which tools, which build, which risks. Written advice you can act on.</dd></div>
+</dl>
+</section>
+
+<section class="row" id="method" aria-labelledby="m">
+<h2 class="t" id="m">How a project runs</h2>
+<ol>
+<li><strong>Define.</strong> We write the scope down: what is in, what is out, what done looks like. You approve it before anything is built.</li>
+<li><strong>Design.</strong> Flows and screens, tested with real users where it matters.</li>
+<li><strong>Build.</strong> A demo every week, so you see progress and can change direction early.</li>
+<li><strong>Hand over.</strong> Launch, documentation, and a support period. The code and accounts are yours.</li>
+</ol>
+</section>
+
+<section class="row" id="school" aria-labelledby="sc">
+<h2 class="t" id="sc">Arkon School</h2>
+<div>
+<p>Arkon School teaches people to build products, in cohorts. You work in a small group, with working builders, on a real product, from first research to launch and growth.</p>
+<ol>
+<li><strong>Research.</strong> Find a problem worth solving and talk to the people who have it.</li>
+<li><strong>Design.</strong> Turn what you learned into flows, screens and a prototype.</li>
+<li><strong>Build.</strong> Make the first working version.</li>
+<li><strong>Launch.</strong> Put it in front of real users.</li>
+<li><strong>Scale.</strong> Measure, improve and decide what to do next.</li>
+</ol>
+<p class="note">We run cohorts, not recorded courses, so you get live feedback and a group to build with. [Add: first cohort dates, length, seats, price and who it is for.]</p>
+<p><a class="btn" href="mailto:arkonmade@gmail.com?subject=Arkon%20School%20waitlist">Join the waitlist</a></p>
+</div>
+</section>
+
+<section class="row" id="work" aria-labelledby="w">
+<h2 class="t" id="w">Work</h2>
+<div class="empty">
+<p><strong>Nothing is published here yet.</strong> We are a new studio, and we would rather show one real project than ten borrowed ones.</p>
+<p>Our first projects will appear here as build records: the problem, the decisions, the product and what happened after launch. If you want to be one of them, ask about our founding rates.</p>
+<p><a href="mailto:arkonmade@gmail.com?subject=Founding%20project">Ask about a founding project</a></p>
+</div>
+</section>
+
+<section class="row" id="team" aria-labelledby="tm">
+<h2 class="t" id="tm">Team</h2>
+<div>
+<p>We work as one team, from product design to backend, full-stack and AI engineering. We visit clients across the Northern Province in person and work with founders and businesses elsewhere by video.</p>
+<dl>
+<div><dt>[Name]</dt><dd>Product design and direction</dd></div>
+<div><dt>[Name]</dt><dd>Backend engineering</dd></div>
+<div><dt>[Name]</dt><dd>Full-stack engineering</dd></div>
+<div><dt>[Name]</dt><dd>AI and data</dd></div>
+</dl>
+<p class="note">[Add a real photo and two sentences for each person, with their permission. Describe each person’s relationship to Arkon accurately.]</p>
+<p>The standard we hold ourselves to: real before polished, fixed scope and fixed price, we show the working, and we say it plainly.</p>
+</div>
+</section>
+
+<section class="row" id="contact" aria-labelledby="c">
+<h2 class="t" id="c">Start a project</h2>
+<div>
+<p>Tell us what you are building and what it needs to do. This form works at any hour. We reply within one working day, usually with questions.</p>
+<form name="intake" method="POST" action="/thank-you" data-netlify="true" netlify-honeypot="bot-field">
+<input type="hidden" name="form-name" value="intake">
+<p hidden><label>Leave this empty <input name="bot-field"></label></p>
+<label>Your name<input name="name" autocomplete="name" required></label>
+<label>Email<input type="email" name="email" autocomplete="email" required></label>
+<label>What are you building, and what must it do?<textarea name="brief" required></textarea></label>
+<label>Stage<select name="stage"><option>Idea</option><option>Prototype</option><option>Already live</option><option>Not sure</option></select></label>
+<label>Budget range<select name="budget"><option>Under $500</option><option>$500 to $2,000</option><option>$2,000 to $5,000</option><option>$5,000 to $15,000</option><option>$15,000 or more</option><option>Not sure</option></select></label>
+<button class="btn" type="submit">Send to Arkon</button>
+</form>
+<p class="note">Prefer to write directly? <a class="mail" href="mailto:arkonmade@gmail.com?subject=New%20project">arkonmade@gmail.com</a></p>
+<!-- Replace with hello@arkonmade.com once the domain mailbox exists. Add a WhatsApp link here. The form uses Netlify Forms; create /thank-you.html. -->
+</div>
+</section>
+
+</div>
+</main>
+
+<footer>
+<div class="wrap">
+<span>Arkon Studio and Arkon School, Musanze, Rwanda</span>
+<span>Built here. Built like it matters.</span>
+</div>
+</footer>
+
+<script>
+(function(){
+  /* EDIT THESE: office opening date, staffed days and desk hours (Central Africa Time, UTC+2) */
+  var OFFICE_OPENS=new Date('2027-01-05T00:00:00+02:00'),DAYS=['Mon','Tue','Wed','Thu','Fri'],OPEN_H=8,CLOSE_H=22,TZ='Africa/Kigali';
+  var st=document.getElementById('status'),mine=document.getElementById('mine');
+  function hm(d,z){return new Intl.DateTimeFormat('en-GB',{hour:'2-digit',minute:'2-digit',hourCycle:'h23',timeZone:z}).format(d)}
+  function tick(){
+    var n=new Date();
+    if(n<OFFICE_OPENS){st.textContent='Our Musanze office opens in January 2027. Until then, send us a message any time and we reply within one working day.';return}
+    var p=new Intl.DateTimeFormat('en-GB',{weekday:'short',hour:'numeric',hourCycle:'h23',timeZone:TZ}).formatToParts(n);
+    var wd=p.filter(function(x){return x.type==='weekday'})[0].value,h=+p.filter(function(x){return x.type==='hour'})[0].value;
+    var open=DAYS.indexOf(wd)>-1&&h>=OPEN_H&&h<CLOSE_H;
+    st.textContent='It is '+hm(n,TZ)+' in Musanze. Our desk is '+(open?'staffed now.':'closed. Send a message and we reply when it opens.');
+  }
+  try{
+    var d=new Date(),y=d.getUTCFullYear(),m=d.getUTCMonth(),day=d.getUTCDate();
+    mine.textContent='Desk hours in your time: '+hm(new Date(Date.UTC(y,m,day,OPEN_H-2)))+' to '+hm(new Date(Date.UTC(y,m,day,CLOSE_H-2)))+' (from January 2027).';
+    tick();setInterval(tick,30000);
+  }catch(e){}
+})();
+</script>
+</body>
+</html>

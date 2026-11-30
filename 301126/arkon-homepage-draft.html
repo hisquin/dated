@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Arkon Studio | Product design and development studio in Musanze, Rwanda</title>
+<meta name="description" content="Arkon Studio designs and builds brand identities, web and mobile apps and custom software from Musanze, Rwanda. Fixed scope, weekly demos, work shown as it ships.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=JetBrains+Mono:wght@400&display=swap">
+<style>
+:root{--paper:#F4F6F3;--mist:#E3E9E5;--ink:#1E2527;--slate:#566063;--moss:#2C6A55;--rule:#C4CEC8;--on-moss:#F4F6F3;
+--sans:"Bricolage Grotesque",ui-sans-serif,system-ui,sans-serif;--serif:"Source Serif 4",Georgia,serif;--mono:"JetBrains Mono",ui-monospace,monospace;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light dark}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--paper:#131A1B;--mist:#1B2526;--ink:#E6ECE8;--slate:#9DAAA7;--moss:#79C4A5;--rule:#2D3A3B;--on-moss:#131A1B}}
+:root[data-theme="dark"]{--paper:#131A1B;--mist:#1B2526;--ink:#E6ECE8;--slate:#9DAAA7;--moss:#79C4A5;--rule:#2D3A3B;--on-moss:#131A1B}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 1.125rem/1.65 var(--serif)}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--moss);outline-offset:3px}
+.skip{position:absolute;left:-999px;top:0;background:var(--moss);color:var(--on-moss);padding:.6rem 1rem;font-family:var(--sans)}
+.skip:focus{left:0}
+.wrap{max-width:70rem;margin:0 auto;padding:0 1.5rem}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-top:1.4rem;padding-bottom:1.4rem;flex-wrap:wrap}
+.mark{font:800 1.7rem/1 var(--sans);letter-spacing:-.04em;text-decoration:none}
+nav{display:flex;align-items:center;gap:1.6rem;font:500 1rem var(--sans);flex-wrap:wrap}
+nav a{text-decoration:none}
+nav a:hover{text-decoration:underline;text-underline-offset:.25em}
+.btn{display:inline-block;font:800 1rem/1 var(--sans);background:var(--moss);color:var(--on-moss);padding:.95rem 1.4rem;border-radius:2px;text-decoration:none}
+.btn:hover{filter:brightness(1.12)}
+.btn.ghost{background:none;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
+.hero{display:grid;gap:3rem;padding:clamp(3rem,10vh,7rem) 0 clamp(3rem,8vh,5rem)}
+h1{font:800 clamp(3.1rem,10vw,8rem)/.92 var(--sans);letter-spacing:-.045em;margin:0 0 1.6rem}
+h1 span{display:block}
+.lede{max-width:34rem;margin:0 0 2rem;font-size:1.25rem}
+.actions{display:flex;gap:1rem;flex-wrap:wrap}
+.place{border-left:3px solid var(--moss);padding-left:1.25rem;font-size:1rem}
+.place h2{font:800 1.25rem var(--sans);margin:0 0 .4rem;letter-spacing:-.02em}
+.place p{margin:.35rem 0}
+.coord{font:400 .9rem var(--mono);color:var(--slate)}
+@media (min-width:900px){.hero{grid-template-columns:minmax(0,8fr) minmax(0,4fr);align-items:end}}
+.row{display:grid;gap:1.2rem 3rem;padding:3.5rem 0;border-top:1px solid var(--rule)}
+@media (min-width:900px){.row{grid-template-columns:minmax(0,4fr) minmax(0,8fr)}}
+h2.t{font:800 clamp(1.8rem,3.6vw,2.6rem)/1.05 var(--sans);letter-spacing:-.035em;margin:0}
+.row p{margin:0 0 1rem;max-width:40rem}
+dl{margin:0;max-width:42rem}
+dl>div{padding:1.1rem 0;border-bottom:1px solid var(--rule)}
+dl>div:first-child{padding-top:0}
+dt{font:800 1.3rem var(--sans);letter-spacing:-.02em}
+dd{margin:.3rem 0 0;color:var(--slate)}
+ol,ul{margin:0;padding-left:1.3rem;max-width:42rem}
+li{margin:0 0 1rem;padding-left:.3rem}
+li::marker{font-family:var(--sans);font-weight:800;color:var(--moss)}
+li strong{font-family:var(--sans);font-weight:800;letter-spacing:-.01em}
+.empty{background:var(--mist);padding:1.6rem;max-width:42rem}
+.empty p:last-child{margin-bottom:0}
+.mail{font:800 clamp(1.4rem,4vw,2.4rem) var(--sans);letter-spacing:-.03em;word-break:break-word}
+footer{border-top:1px solid var(--rule);margin-top:2rem}
+footer .wrap{padding-top:2rem;padding-bottom:2.5rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.95rem;color:var(--slate)}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header>
+<div class="wrap">
+<a class="mark" href="#top" aria-label="Arkon Studio, home">arkon</a>
+<nav aria-label="Primary">
+<a href="#work">Work</a><a href="#services">Services</a><a href="#method">Method</a><a href="#studio">Studio</a>
+<a class="btn" href="#contact">Start a project</a>
+</nav>
+</div>
+</header>
+
+<main id="main">
+<div class="wrap" id="top">
+
+<section class="hero" aria-labelledby="h">
+<div>
+<h1 id="h"><span>Built here.</span><span>Built like it matters.</span></h1>
+<p class="lede">Arkon is a product design and development studio in Musanze, Rwanda. We design brand identities, build web and mobile apps and custom software, and advise on technology decisions, with one small team from first sketch to launch.</p>
+<div class="actions">
+<a class="btn" href="#contact">Start a project</a>
+<a class="btn ghost" href="#method">See how we work</a>
+</div>
+</div>
+<aside class="place" aria-label="Studio location and hours">
+<h2>Musanze, Rwanda</h2>
+<p class="coord">1.50°S 29.63°E, about 1,850 m</p>
+<p id="clock">Studio hours: Monday to Friday, 08:00 to 17:00 Central Africa Time (UTC+2).</p>
+<p id="mine"></p>
+</aside>
+</section>
+
+<section class="row" id="services" aria-labelledby="s">
+<h2 class="t" id="s">What we make</h2>
+<dl>
+<div><dt>Brand identity</dt><dd>Name, logo, colour, type and the guidelines to use them. For new companies and for companies that have outgrown their first logo.</dd></div>
+<div><dt>Web and mobile apps</dt><dd>Websites, booking and inquiry systems, web apps and mobile apps, designed and built by the same people.</dd></div>
+<div><dt>Custom software</dt><dd>Internal tools, workflow systems and integrations for businesses whose needs don’t fit off-the-shelf software.</dd></div>
+<div><dt>IT consulting</dt><dd>A second opinion before you spend: which tools, which build, which risks. Written advice you can act on.</dd></div>
+</dl>
+</section>
+
+<section class="row" id="method" aria-labelledby="m">
+<h2 class="t" id="m">How a project runs</h2>
+<ol>
+<li><strong>Define.</strong> We write the scope down: what is in, what is out, what done looks like. You approve it before anything is built.</li>
+<li><strong>Design.</strong> Flows and screens, tested with real users where it matters.</li>
+<li><strong>Build.</strong> A demo every week, so you see progress and can change direction early.</li>
+<li><strong>Hand over.</strong> Launch, documentation, and a support period. The code and accounts are yours.</li>
+</ol>
+</section>
+
+<section class="row" aria-labelledby="st">
+<h2 class="t" id="st">The standard we hold ourselves to</h2>
+<ul>
+<li><strong>Real before polished.</strong> A product counts when real people are using it.</li>
+<li><strong>Fixed scope, fixed price.</strong> Changes are agreed in writing before work continues.</li>
+<li><strong>We show the working.</strong> Decisions and trade-offs are recorded, including the ones we reversed.</li>
+<li><strong>We say it plainly.</strong> No claim we can’t prove.</li>
+</ul>
+</section>
+
+<section class="row" id="work" aria-labelledby="w">
+<h2 class="t" id="w">Work</h2>
+<div class="empty">
+<p><strong>Nothing is published here yet.</strong> We are a new studio, and we would rather show one real project than ten borrowed ones.</p>
+<p>Our first projects will appear here as build records: the problem, the decisions, the product and what happened after launch. If you want to be one of them, ask about our founding rates.</p>
+<p><a href="mailto:arkonmade@gmail.com?subject=Founding%20project">Ask about a founding project</a></p>
+</div>
+</section>
+
+<section class="row" id="studio" aria-labelledby="sd">
+<h2 class="t" id="sd">Studio</h2>
+<div>
+<p>We work from Musanze, at the foot of the Virunga volcanoes in northern Rwanda. We visit clients across the Northern Province in person, and work with founders and businesses anywhere else by video and message.</p>
+<p>[Add: who you are, in two or three sentences each, with a real photo of every person. This is the most important paragraph on the page.]</p>
+</div>
+</section>
+
+<section class="row" id="contact" aria-labelledby="c">
+<h2 class="t" id="c">Start a project</h2>
+<div>
+<p>Tell us what you are building and what it needs to do. We reply within one working day, usually with questions.</p>
+<p><a class="mail" href="mailto:arkonmade@gmail.com?subject=New%20project">arkonmade@gmail.com</a></p>
+<!-- Replace with hello@arkonmade.com once the domain and mailbox are live. Add a WhatsApp link here. -->
+</div>
+</section>
+
+</div>
+</main>
+
+<footer>
+<div class="wrap">
+<span>Arkon Studio, Musanze, Rwanda</span>
+<span>Built here. Built like it matters.</span>
+</div>
+</footer>
+
+<script>
+(function(){
+  var tz='Africa/Kigali',clock=document.getElementById('clock'),mine=document.getElementById('mine');
+  function hm(d,z){return new Intl.DateTimeFormat('en-GB',{hour:'2-digit',minute:'2-digit',hourCycle:'h23',timeZone:z}).format(d)}
+  function tick(){
+    var n=new Date(),p=new Intl.DateTimeFormat('en-GB',{weekday:'short',hour:'numeric',hourCycle:'h23',timeZone:tz}).formatToParts(n);
+    var wd=p.filter(function(x){return x.type==='weekday'})[0].value;
+    var h=+p.filter(function(x){return x.type==='hour'})[0].value;
+    var open=['Mon','Tue','Wed','Thu','Fri'].indexOf(wd)>-1&&h>=8&&h<17;
+    clock.textContent='It is '+hm(n,tz)+' in Musanze. The studio is '+(open?'open':'closed')+' (Mon to Fri, 08:00 to 17:00).';
+  }
+  try{
+    var d=new Date(),y=d.getUTCFullYear(),m=d.getUTCMonth(),day=d.getUTCDate();
+    mine.textContent='In your time, our working day is '+hm(new Date(Date.UTC(y,m,day,6)))+' to '+hm(new Date(Date.UTC(y,m,day,15)))+'.';
+    tick();setInterval(tick,30000);
+  }catch(e){}
+})();
+</script>
+</body>
+</html>
