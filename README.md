@@ -4,7 +4,7 @@ https://lovable.dev/projects/6482ca1a-462d-41cb-b091-634fd7697455?magic_link=mc_
 ---
 
 > [CLAUDE FOUNDER'S PLAYBOOK](https://assets.claude.com/503ee04b4aa55a4db49a69b993463b6fa8dad6d8.pdf)
-
+https://lovable.dev/projects/00fb1f76-caf9-4447-bc5e-927a5094a9c5?magic_link=mc_9cba696e-2945-4cc1-9a28-ff77d313f46a
 ---
 
 
