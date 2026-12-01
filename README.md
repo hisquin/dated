@@ -1,6 +1,14 @@
 https://lovable.dev/projects/6482ca1a-462d-41cb-b091-634fd7697455?magic_link=mc_d3b9df38-d570-42eb-8d40-84a83bbcd6fc
 
 
+---
+
+> [CLAUDE FOUNDER'S PLAYBOOK](https://assets.claude.com/503ee04b4aa55a4db49a69b993463b6fa8dad6d8.pdf)
+
+---
+
+
+
 Yes. And I think this is a much better naming research method than brainstorming names from scratch.
 
 What you're describing is essentially **global naming reconnaissance**: find relatively small, locally established brands in other countries, study their names, identify what makes them distinctive, and investigate whether their naming logic could translate into a new Rwandan brand.
