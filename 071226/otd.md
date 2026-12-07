@@ -1324,3 +1324,8 @@ Be critical, deliberate, and quality-driven throughout the process.
 # IG ACQUIRED
 
 > `@wekeecom` 0788523176 `secretsieger@gmail.com`
+
+# COURSES
+
+- https://academycourses.itu.int/my/
+  `vawovek759@epaiy.com` `Ubunyarwanda@123` #Umunyarwanda@123
