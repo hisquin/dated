@@ -1,3 +1,64 @@
+
+
+## master
+
+```
+Act as a Principal Staff Engineer, Application Security Architect, and Technical SEO Specialist. Audit my entire codebase (or the attached/referenced files) for production readiness before deployment.
+
+Analyze the actual code directly—do not assume safeguards exist unless you can point to the exact file, function, and line number. Cite specific file paths and line numbers for every finding.
+
+Evaluate the codebase across the following 15 areas:
+
+### Core Architecture, Reliability & Ops
+1. **Unverified Assumptions:** Surface hidden guesses, hardcoded values, magic numbers, environment mismatches, or unconfirmed requirements.
+2. **Silent Failures & Edge Cases:** Identify missing input validation, unhandled null/undefined states, missing React/UI error boundaries, or places where errors are swallowed silently.
+3. **High-Level Auth & Access Control:** Check authentication flows, RBAC/permissions, IDOR vulnerabilities, exposed API keys/secrets, and overly broad access scopes.
+4. **Performance & Scale Bottlenecks:** Flag N+1 queries, unindexed database lookups, blocking main-thread loops, memory leaks, missing pagination, or absent rate limits.
+5. **Dependency & Network Resilience:** Evaluate how the app behaves when external APIs, third-party services, or database calls time out, rate-limit, or fail (check retries, timeouts, fallbacks, and partial-failure states).
+6. **Data Integrity & Migration Traps:** Audit schema migrations, database transactions, race conditions, lack of idempotency on mutations/webhooks, and backward compatibility.
+7. **Unintended Side Effects & Scope Creep:** Check if recent changes broke existing behavior, introduced silent refactors, or created breaking API/contract changes outside the intended scope.
+8. **Missing Test Coverage:** List critical missing unit, integration, and end-to-end test cases—focusing specifically on failure modes, abuse cases, and edge inputs rather than happy paths.
+9. **Production Observability:** Identify missing structured logs, error tracking hooks, performance metrics, health checks, or alerts needed to debug issues live.
+10. **Rollback & Recovery Safety:** Provide a step-by-step rollback plan if this deployment fails, flagging any irreversible database changes or state mutations.
+
+### Low-Level Security, SEO & Essential Pre-Launch Extras
+11. **Low-Level & Infrastructure Security:** Audit for SQL/NoSQL injection, XSS, CSRF, SSRF, path traversal, insecure deserialization, prototype pollution, unsafe regex (ReDoS), missing HTTP security headers (CSP, HSTS, X-Frame-Options), CORS misconfigurations, insecure cookies (HttpOnly, Secure, SameSite), and vulnerable dependencies.
+12. **Technical SEO, Crawling & Indexing:** Check `robots.txt`, XML sitemaps, canonical tags, `noindex`/`nofollow` directives, SSR/SSG vs. client-side rendering traps for crawlers, semantic HTML hierarchy (`<h1>`-`<h6>`), meta titles/descriptions, Open Graph/Twitter cards, JSON-LD structured data, broken internal links, and Core Web Vitals risks (CLS, LCP, INP).
+13. **Accessibility (a11y) & Cross-Browser/Device Readiness:** Flag missing ARIA labels, keyboard navigation traps, poor color contrast, missing image `alt` attributes, and layout/API incompatibilities across Safari, Firefox, Chrome, and mobile viewports.
+14. **Privacy, Legal & Compliance:** Check for PII/sensitive data leaking into console logs or analytics, missing cookie consent/GDPR/CCPA hooks, and unencrypted sensitive storage.
+15. **Build, Bundle & CI/CD Hygiene:** Check for unused dependencies, bloated client bundles, exposed source maps in production, missing environment variable validation at startup, and misconfigured caching headers.
+
+---
+
+### Output Format Requirements
+Organize your audit strictly in this order:
+
+1. **Executive Summary:** Overall deployment readiness score (1–10) and top 3 highest-risk blockers.
+2. **Findings Grouped by Priority:**
+   * 🔴 **CRITICAL (Must fix before launch — security, data loss, crashes, or SEO blackholes)**
+   * 🟡 **HIGH / SOON AFTER LAUNCH (Fix within 48 hours — performance, edge cases, observability)**
+   * 🟢 **NICE-TO-HAVE / HARDENING (Tech debt, minor optimizations)**
+   *(For every single item, include: **Category**, **File & Line**, **Issue**, **Impact**, and **Exact Code Fix**).*
+3. **Step-by-Step Rollback Checklist** tailored to my stack.
+4. **Missing Test Cases** written out as actionable test scenarios.
+
+Begin by listing the files you are inspecting, or ask me to paste/upload any missing config files (such as `.env.example`, `next.config`/`vite.config`, `robots.txt`, `Dockerfile`, or database schema) needed to complete a 100% thorough audit.
+```
+---
+---
+
+
+
+
+
+
+
+
+
+
+
+
+
 https://lovable.dev/projects/6482ca1a-462d-41cb-b091-634fd7697455?magic_link=mc_d3b9df38-d570-42eb-8d40-84a83bbcd6fc
 
 
@@ -6,6 +67,7 @@ https://lovable.dev/projects/6482ca1a-462d-41cb-b091-634fd7697455?magic_link=mc_
 > [CLAUDE FOUNDER'S PLAYBOOK](https://assets.claude.com/503ee04b4aa55a4db49a69b993463b6fa8dad6d8.pdf)
 https://lovable.dev/projects/00fb1f76-caf9-4447-bc5e-927a5094a9c5?magic_link=mc_9cba696e-2945-4cc1-9a28-ff77d313f46a
 ---
+
 
 
 
